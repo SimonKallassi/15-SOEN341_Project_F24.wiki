@@ -1,0 +1,4 @@
+Python Flask:
+We chose python flask because it is a lightweight and flexible framework, perfect for this project. Flask allow us to choose only the necessary tools needed and does not impose unnecessary overhead which makes it really flexible and easy to use for our university project.
+MySQL:
+We chose MySQL because of its reliability and widespread use in web development. This means there are already a lot of libraries that will let us connect it to our flask framework making it easier to establish a secure and efficient database connection. Finally, establishing a MySQL database using XAMPP and myPHPadmin user interface is quick and easy way to start coding immediately.
