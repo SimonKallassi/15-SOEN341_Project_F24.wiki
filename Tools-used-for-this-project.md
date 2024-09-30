@@ -1,7 +1,9 @@
 Frontend:
-In the frontend, this project has been built using HTML, CSS, ReactJS, and NextJS to give a modern and responsive user interface. First and foremost, HTML and CSS, being basic web technologies, form the backbone of any website since HTML sets the structure while CSS implements the style. Both these technologies ensure we can introduce creativity to our project's design and make them responsive for better performance. We can achieve adaptability for different screen sizes using CSS to make it look good on both desktop and mobile.
+In the frontend, this project has been built using HTML, CSS, ReactJS, and NextJS to give a modern and responsive user interface. First and foremost, HTML and CSS, being basic web technologies, form the backbone of any website since HTML sets the structure while CSS implements the style. Both these technologies ensure we can introduce creativity to our project's design and make them responsive for better performance. We can make it work for different screen sizes using CSS and make it look good on both desktop and mobile. 
+
 
 ReactJs and nextJS.
+We selected ReactJs for our project for its component-based architecture, which simplifies the process of building interactive and dynamic user interfaces. React allows for efficient rendering, making it ideal for our web development project. Additionally, we’re using NextJS to improve the performance of the website by enabling server-side rendering, which helps in loading pages faster. NextJS also streamlines routing, which is particularly helpful in structuring our application which means we wont need flask for routing.
 
 
 Backend:
