@@ -1,3 +1,6 @@
+Frontend:
+In the frontend, this project has been built using HTML, CSS, ReactJS, and NextJS to give a modern and responsive user interface.
+
 Python Flask:
 We chose python flask because it is a lightweight and flexible framework, perfect for this project. Flask allow us to choose only the necessary tools needed and does not impose unnecessary overhead which makes it really flexible and easy to use for our university project.
 MySQL:
