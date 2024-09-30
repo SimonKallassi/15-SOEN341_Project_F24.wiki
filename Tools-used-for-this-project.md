@@ -1,6 +1,10 @@
 Frontend:
-In the frontend, this project has been built using HTML, CSS, ReactJS, and NextJS to give a modern and responsive user interface. First and foremost, HTML and CSS, being basic web technologies, form the backbone of any website since HTML sets the structure while CSS implements the style
+In the frontend, this project has been built using HTML, CSS, ReactJS, and NextJS to give a modern and responsive user interface. First and foremost, HTML and CSS, being basic web technologies, form the backbone of any website since HTML sets the structure while CSS implements the style. Both these technologies ensure we can introduce creativity to our project's design and make them responsive for better performance. We can achieve adaptability for different screen sizes using CSS to make it look good on both desktop and mobile.
 
+ReactJs and nextJS.
+
+
+Backend:
 Python Flask:
 We chose python flask because it is a lightweight and flexible framework, perfect for this project. Flask allow us to choose only the necessary tools needed and does not impose unnecessary overhead which makes it really flexible and easy to use for our university project.
 MySQL:
