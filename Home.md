@@ -1,4 +1,5 @@
-Welcome to the 15-SOEN341_Project_F24 wiki!
+Welcome to the 15-SOEN341_Project_F24 Wiki!
 
-write why we chose each teechnology ... react flask ...
+In this wiki, we will be explaining what technology did we use for our project, explain those choices and each contributors roles.
+
 
