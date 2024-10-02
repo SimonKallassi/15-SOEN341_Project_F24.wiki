@@ -38,5 +38,12 @@ Najmuddin Nazary - Backend Developer and Documentation.
           . Writing and maintaining detailed project documentation, which includes creating the project wiki and meeting minutes.
 
 
+Youssef Marzouk - Frontend Developer and Documentation:
+          . Building the visual structure and design of the website using HTML and CSS and ReactJs.
+          . Implementing user-facing functionalities such as forms, buttons, and navigation to create a cohesive and intuitive user experience.
+          . Keeping track of meeting minutes, ensuring all team members are aligned on project goals, decisions, and next steps.
+          . Keeping track of submission deadline for each milestone and submitting any necessary documentation on Moodle.
+
+
 
 
