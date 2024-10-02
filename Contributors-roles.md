@@ -27,7 +27,7 @@ Paoleno Nikyema - Frontend Developer and Project Coordinator.
           . Developing interactive and dyanamic components using ReactJS.
           . Implementing user-facing functionalities such as forms, buttons, and navigation to create a cohesive and intuitive user experience.
           . Making sure that tasks are getting completed on time and updating project Gantt chart.
-          . Keeping track of project milestones and issues using GitHub Issues and GitHub Projects, making sure that tasks are tracked and completed on time.
+          . Keeping track of project milestones and issues using GitHub Issues and GitHub Projects.
 
 Najmuddin Nazary - Backend Developer and Documentation.
   
