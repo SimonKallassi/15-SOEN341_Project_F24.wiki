@@ -29,5 +29,14 @@ Paoleno Nikyema - Frontend Developer and Project Coordinator.
           . Making sure that tasks are getting completed on time and updating project Gantt chart.
           . Keeping track of project milestones and issues using GitHub Issues and GitHub Projects, making sure that tasks are tracked and completed on time.
 
+Najmuddin Nazary - Backend Developer and Documentation.
+  
+          . Setting up and maintaining the MySQL database using phpMyAdmin to store and manage user data.
+          . Developing the login and signup functionalities, ensuring secure authentication and role-based access for different user types (students and  teachers).
+          . Ensuring the integration between the frontend and backend is smooth by creating and managing the necessary RESTful APIs.
+          . Managing data flow from the frontend to the database, handling operations like data retrieval, insertion, and updates efficiently.
+          . Writing and maintaining detailed project documentation, which includes creating the project wiki and meeting minutes.
+
+
 
 
