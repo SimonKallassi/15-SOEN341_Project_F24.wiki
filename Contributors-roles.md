@@ -39,12 +39,14 @@ Najmuddin Nazary - Backend Developer and Documentation.
 
 
 Youssef Marzouk - Frontend Developer and Documentation:
+
           . Building the visual structure and design of the website using HTML and CSS and ReactJs.
           . Implementing user-facing functionalities such as forms, buttons, and navigation to create a cohesive and intuitive user experience.
           . Keeping track of meeting minutes, ensuring all team members are aligned on project goals, decisions, and next steps.
           . Keeping track of submission deadline for each milestone and submitting any necessary documentation on Moodle.
 
 Bushr Eiddo - Frontend Developer:
+
           . Building and designing webpages using HTML, CSS and ReactJs.
           . Implementing user-facing functionalities such as forms, buttons, and navigation to create a cohesive and intuitive user experience.
           . Developing interactive and dynamic components using ReactJS for a easy to maintain and modular frontend code.
