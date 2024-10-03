@@ -1,4 +1,4 @@
-Simon Kallassi - Frontend Developer and GitHub repository manager
+Simon Kallassi - Full Stack Developer and GitHub repository manager
      
          . Building the visual structure and design of the website using HTML and CSS and ReactJs.
          . Developing interactive and dynamic components using ReactJS to create reusable and modular frontend code.
