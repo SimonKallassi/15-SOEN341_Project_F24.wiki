@@ -1,3 +1,27 @@
-Welcome to the 15-SOEN341_Project_F24 Wiki!
-
-In this wiki, we will be explaining what technology was used for our project, explain those choices and each contributors roles.
+Peer Evaluator Project Wiki
+Table of Contents
+[Project Overview](https://github.com/SimonKallassi/15-SOEN341_Project_F24/wiki/Home/_edit#project-overview)
+[Features](https://github.com/SimonKallassi/15-SOEN341_Project_F24/wiki/Home/_edit#features)
+[Student Role](https://github.com/SimonKallassi/15-SOEN341_Project_F24/wiki/Home/_edit#student-role)
+[Teacher Role](https://github.com/SimonKallassi/15-SOEN341_Project_F24/wiki/Home/_edit#teacher-role)
+[Admin Role (Optional)](https://github.com/SimonKallassi/15-SOEN341_Project_F24/wiki/Home/_edit#admin-role-optional)
+[Frontend Architecture](https://github.com/SimonKallassi/15-SOEN341_Project_F24/wiki/Home/_edit#frontend-architecture)
+[React Native & Next.js Integration](https://github.com/SimonKallassi/15-SOEN341_Project_F24/wiki/Home/_edit#react-native--nextjs-integration)
+[UI/UX Design with CSS and HTML](https://github.com/SimonKallassi/15-SOEN341_Project_F24/wiki/Home/_edit#uiux-design-with-css-and-html)
+[Responsive Design and Accessibility](https://github.com/SimonKallassi/15-SOEN341_Project_F24/wiki/Home/_edit#responsive-design-and-accessibility)
+[Backend Architecture](https://github.com/SimonKallassi/15-SOEN341_Project_F24/wiki/Home/_edit#backend-architecture)
+[FastAPI for API Development](https://github.com/SimonKallassi/15-SOEN341_Project_F24/wiki/Home/_edit#fastapi-for-api-development)
+[Database and Data Modeling](https://github.com/SimonKallassi/15-SOEN341_Project_F24/wiki/Home/_edit#database-and-data-modeling)
+[Docker for Hosting and Deployment](https://github.com/SimonKallassi/15-SOEN341_Project_F24/wiki/Home/_edit#docker-for-hosting-and-deployment)
+[Core Functionality](https://github.com/SimonKallassi/15-SOEN341_Project_F24/wiki/Home/_edit#core-functionality)
+[Joining Classrooms and Grouping](https://github.com/SimonKallassi/15-SOEN341_Project_F24/wiki/Home/_edit#joining-classrooms-and-grouping)
+[Peer Review Mechanism](https://github.com/SimonKallassi/15-SOEN341_Project_F24/wiki/Home/_edit#peer-review-mechanism)
+[Role-Based Access Control](https://github.com/SimonKallassi/15-SOEN341_Project_F24/wiki/Home/_edit#role-based-access-control)
+[API Documentation](https://github.com/SimonKallassi/15-SOEN341_Project_F24/wiki/Home/_edit#api-documentation)
+[Endpoints for User Authentication](https://github.com/SimonKallassi/15-SOEN341_Project_F24/wiki/Home/_edit#endpoints-for-user-authentication)
+[Endpoints for Classroom Management](https://github.com/SimonKallassi/15-SOEN341_Project_F24/wiki/Home/_edit#endpoints-for-classroom-management)
+[Endpoints for Peer Review Submissions](https://github.com/SimonKallassi/15-SOEN341_Project_F24/wiki/Home/_edit#endpoints-for-peer-review-submissions)
+[Frontend and Backend Integration](https://github.com/SimonKallassi/15-SOEN341_Project_F24/wiki/Home/_edit#frontend-and-backend-integration)
+[Deployment and Hosting](https://github.com/SimonKallassi/15-SOEN341_Project_F24/wiki/Home/_edit#deployment-and-hosting)
+[Future Development and Improvements](https://github.com/SimonKallassi/15-SOEN341_Project_F24/wiki/Home/_edit#future-development-and-improvements)
+[Conclusion](https://github.com/SimonKallassi/15-SOEN341_Project_F24/wiki/Home/_edit#conclusion)
