@@ -17,10 +17,6 @@ The website is designed with ease of use in mind, featuring three primary roles:
 - Group management features include automated and manual group creation.  
 - Teachers can view submitted evaluations and provide feedback to students.
 
-### Admin Role (Optional)
-- **Admins** can view an overview of classrooms, users, and evaluations.  
-- Management features include user permissions, classroom access, and activity logs.
-
 ## Frontend Architecture
 
 ### React Native & Next.js Integration
