@@ -4,7 +4,13 @@ Frontend - HTML, CSS, ReactJs, NextJS
           We selected ReactJs for our project for its component-based architecture, which simplifies the process of building interactive and dynamic user    interfaces. React allows for efficient rendering, making it ideal for our web development project. Additionally, we’re using NextJS to improve the performance of the website by enabling server-side rendering, which helps in loading pages faster. NextJS also streamlines routing, which is particularly helpful in structuring our application which means we wont need flask for routing.
 
 
-Backend - Python Flas, mySQL
+Backend - Python, FastAPI, PostgreSQL, Docker, PGAdmin,
 
-          We chose python flask because it is a lightweight and flexible framework, perfect for this project. Flask allow us to choose only the necessary tools needed and does not impose unnecessary overhead which makes it really flexible and easy to use for our university project.
-          We chose MySQL because of its reliability and widespread use in web development. This means there are already a lot of libraries that will let us connect it to our flask framework making it easier to establish a secure and efficient database connection. Finally, establishing a MySQL database using XAMPP and myPHPadmin user interface is quick and easy way to start coding immediately.
+             For the backend, our project use Python and FastAPI to build a high-performance, scalable, and asynchronous web application API. We chose Python due to its readability, extensive libraries, which supports rapid development and easy integration with various databases and tools. FastAPI, a modern web framework for Python, was selected for its speed and ability to handle asynchronous requests, making it ideal for building a responsive API that can efficiently manage multiple client requests. This combination allows us to create a robust and efficient backend that is both easy to maintain and capable of scaling with our application’s demands.
+
+            We are using PostgreSQL as our database solution due to its reliability, scalability, and compatibility with complex data structures. PostgreSQL’s support for advanced querying and indexing makes it ideal for handling our project's data requirements. To streamline database management and improve team collaboration, PGAdmin serves as our database management tool, providing a graphical interface to easily monitor and manage our database.
+
+           Docker is used for our backend services, ensuring consistency across different environments and making deployment easier. Docker enables us to package our application, along with its dependencies, into isolated containers, which facilitates smooth and predictable deployments regardless of where the application is hosted. This isolation also enhances security and simplifies scaling our services.
+
+
+          
